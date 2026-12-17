@@ -1,0 +1,6 @@
+{
+  "name": "APPPAL ESTRUCTURAL",
+  "description": "Dashboard Ejecutivo de Control de Entrega de Obra Sonora Montana Torre 1 Montaña (40 Pilas, 20 Niveles, CPM Takt y Simulación BIM 4D).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
